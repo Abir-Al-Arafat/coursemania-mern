@@ -1,0 +1,1207 @@
+{
+	"info": {
+		"_postman_id": "6d6f8785-3faf-482a-8ef1-6eb552e00622",
+		"name": "CourseMania",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "29237408"
+	},
+	"item": [
+		{
+			"name": "Courses",
+			"item": [
+				{
+					"name": "Get All Courses",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:8000/api/courses/getall",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"courses",
+								"getall"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get One Course",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:8000/api/courses/6533fcb5f6798fbdbda856cf",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"courses",
+								"6533fcb5f6798fbdbda856cf"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add One Course",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n\t\"title\": \"JavaScript\",\r\n    \"price\": 65,\r\n    \"author\": \"Ed\",\r\n    \"category\": \"frontend\",\r\n    \"chapters\": [{\"name\": \"environment\"}, {\"name\": \"variables\"}, {\"name\": \"functions\"}],\r\n    \"description\": \"Dive in and learn JavaScript from scratch!\",\r\n    \"releaseDate\": \"2000-12-13\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/courses/add",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"courses",
+								"add"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update One Course",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n\t// \"title\": \"JavaScript\"\r\n    \"price\": 102\r\n    // \"author\": \"Ed\",\r\n    // \"category\": \"frontend\",\r\n    // \"chapters\": [{\"name\": \"environment\"}, {\"name\": \"variables\"}, {\"name\": \"functions\"}],\r\n    // \"description\": \"Dive in and learn JavaScript from scratch!\",\r\n    // \"releaseDate\": \"2000-12-13\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/courses/update/65354c72376fc7f5e32e2a94",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"courses",
+								"update",
+								"65354c72376fc7f5e32e2a94"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete One Course",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n\t\"title\": \"JavaScript\",\r\n    \"price\": 65,\r\n    \"author\": \"Ed\",\r\n    \"category\": \"frontend\",\r\n    \"chapters\": [{\"name\": \"environment\"}, {\"name\": \"variables\"}, {\"name\": \"functions\"}],\r\n    \"description\": \"Dive in and learn JavaScript from scratch!\",\r\n    \"releaseDate\": \"2000-12-13\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/courses/65354ca2171767d4dbfed46e",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"courses",
+								"65354ca2171767d4dbfed46e"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Cart",
+			"item": [
+				{
+					"name": "Get All Courses",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:8000/api/courses/getall",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"courses",
+								"getall"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get One Course",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:8000/api/courses/6533fcb5f6798fbdbda856cf",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"courses",
+								"6533fcb5f6798fbdbda856cf"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add One Course to Cart",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n\t\"productId\": \"6533fcb5f6798fbdbda856cf\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/cart/add-product-to-cart/6547d13ae6c5e134e6fe64c3",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"cart",
+								"add-product-to-cart",
+								"6547d13ae6c5e134e6fe64c3"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update One Course",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n\t// \"title\": \"JavaScript\"\r\n    \"price\": 102\r\n    // \"author\": \"Ed\",\r\n    // \"category\": \"frontend\",\r\n    // \"chapters\": [{\"name\": \"environment\"}, {\"name\": \"variables\"}, {\"name\": \"functions\"}],\r\n    // \"description\": \"Dive in and learn JavaScript from scratch!\",\r\n    // \"releaseDate\": \"2000-12-13\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/courses/update/65354c72376fc7f5e32e2a94",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"courses",
+								"update",
+								"65354c72376fc7f5e32e2a94"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete One Course",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n\t\"title\": \"JavaScript\",\r\n    \"price\": 65,\r\n    \"author\": \"Ed\",\r\n    \"category\": \"frontend\",\r\n    \"chapters\": [{\"name\": \"environment\"}, {\"name\": \"variables\"}, {\"name\": \"functions\"}],\r\n    \"description\": \"Dive in and learn JavaScript from scratch!\",\r\n    \"releaseDate\": \"2000-12-13\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/courses/65354ca2171767d4dbfed46e",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"courses",
+								"65354ca2171767d4dbfed46e"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Chapters",
+			"item": [
+				{
+					"name": "Get All Chapters",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:8000/api/courses/chapters/getall",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"courses",
+								"chapters",
+								"getall"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get One Chapter",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:8000/api/courses/chapters/653a960932053353763732af",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"courses",
+								"chapters",
+								"653a960932053353763732af"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add One Chapter",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"Chapter 1\",\r\n    \"subChapters\": [\r\n      {\r\n        \"title\": \"Subchapter 1.1\",\r\n        \"video\": \"video_url_1_1\",\r\n        \"comment\": \"Comment for Subchapter 1.1\"\r\n      },\r\n      {\r\n        \"title\": \"Subchapter 1.2\",\r\n        \"video\": \"video_url_1_2\",\r\n        \"comment\": \"Comment for Subchapter 1.2\"\r\n      }\r\n    ],\r\n    \"description\": \"Description for Chapter 1\",\r\n    \"course\": {\r\n        \"_id\": \"6533fcb5f6798fbdbda856cf\"\r\n    }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/courses/chapters/add",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"courses",
+								"chapters",
+								"add"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update One Chapter",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    // \"title\": \"Chapter 2 updated\",\r\n    \"subChapters\": [\r\n      {\r\n        \"title\": \"Subchapter 3.1 updated\",\r\n        \"video\": \"video_url_3_1 updated\",\r\n        \"comment\": \"Comment for Subchapter 3.1 updated\"\r\n      },\r\n      {\r\n        \"title\": \"Subchapter 3.2 updated\",\r\n        \"video\": \"video_url_3_2 updated\",\r\n        \"comment\": \"Comment for Subchapter 3.2 updated\"\r\n      }\r\n    ]\r\n    // \"description\": \"Description for Chapter 3 updated\",\r\n    // \"course\": {\r\n    //     \"_id\": \"6533fcb5f6798fbdbda856cf\"\r\n    // }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/courses/chapters/update/653a960932053353763732af",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"courses",
+								"chapters",
+								"update",
+								"653a960932053353763732af"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete One Chapter",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/courses/chapters/delete/653d03259d7e8e96efd439ff",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"courses",
+								"chapters",
+								"delete",
+								"653d03259d7e8e96efd439ff"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Quizzes",
+			"item": [
+				{
+					"name": "Get All Quizzes",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:8000/api/quiz/getall",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"quiz",
+								"getall"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get One Quiz",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:8000/api/quiz/654df558f474781590e42604",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"quiz",
+								"654df558f474781590e42604"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add Quiz To Chapter",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"Programming Quiz\",\r\n    \"questions\": [\r\n        {\r\n        \"text\": \"What is the output of 2 + 2 in JavaScript?\",\r\n        \"options\": [\"3\", \"4\", \"22\"],\r\n        \"correctOptionIndex\": 1\r\n        },\r\n        {\r\n        \"text\": \"What is a function in programming?\",\r\n        \"options\": [\"A keyword\", \"A reusable block of code\", \"A variable type\"],\r\n        \"correctOptionIndex\": 1\r\n        },\r\n        {\r\n        \"text\": \"Which programming language is known for its simplicity and readability?\",\r\n        \"options\": [\"Python\", \"C++\", \"Java\"],\r\n        \"correctOptionIndex\": 0\r\n        }\r\n    ],\r\n    \"createdBy\": \"654b4b508e7d24bdf4dc1ebe\",\r\n    \"chapterId\": \"653a960932053353763732af\"\r\n    // \"course\": \"course_id_3\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/quiz/add-to-chapter",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"quiz",
+								"add-to-chapter"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add Quiz To Sub Chapter",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"Science Quiz\",\r\n    \"questions\": [\r\n      {\r\n        \"text\": \"What is the chemical symbol for water?\",\r\n        \"options\": [\"H2O\", \"CO2\", \"O2\"],\r\n        \"correctOptionIndex\": 0\r\n      },\r\n      {\r\n        \"text\": \"What is the powerhouse of the cell?\",\r\n        \"options\": [\"Nucleus\", \"Mitochondria\", \"Ribosome\"],\r\n        \"correctOptionIndex\": 1\r\n      },\r\n      {\r\n        \"text\": \"What gas do plants absorb from the atmosphere?\",\r\n        \"options\": [\"Oxygen\", \"Carbon Dioxide\", \"Nitrogen\"],\r\n        \"correctOptionIndex\": 1\r\n      }\r\n    ],\r\n    \"createdBy\": \"654b4b508e7d24bdf4dc1ebe\",\r\n    \"chapterId\": \"653a960932053353763732af\",\r\n    \"subChapterId\": \"653d3c3b7543d6263bf8ac2c\"\r\n    // \"subChaptertitle\": \"Subchapter 1.1\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/quiz/add-to-sub-chapter",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"quiz",
+								"add-to-sub-chapter"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update One Quiz",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    // \"title\": \"Chapter 2 updated\",\r\n    \"title\": \"Geography Quiz\",\r\n    \"questions\": [\r\n      {\r\n        \"text\": \"What is the capital city of France?\",\r\n        \"options\": [\"Madrid\", \"Rome\", \"Paris\"],\r\n        \"correctOptionIndex\": 2\r\n      },\r\n      {\r\n        \"text\": \"Which river is the longest in the world?\",\r\n        \"options\": [\"Amazon\", \"Nile\", \"Mississippi\"],\r\n        \"correctOptionIndex\": 1\r\n      },\r\n      {\r\n        \"text\": \"Which continent is known as the 'Land Down Under'?\",\r\n        \"options\": [\"Africa\", \"Australia\", \"Asia\"],\r\n        \"correctOptionIndex\": 1\r\n      }\r\n    ],\r\n    \"chapters\": [\"\"]\r\n    // \"description\": \"Description for Chapter 3 updated\",\r\n    // \"course\": {\r\n    //     \"_id\": \"6533fcb5f6798fbdbda856cf\"\r\n    // }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/quiz/update/654da6e547b33240b0eb1d8e",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"quiz",
+								"update",
+								"654da6e547b33240b0eb1d8e"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Toggle Delete on One Quiz",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:8000/api/quiz/toggle-delete/654df558f474781590e42604",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"quiz",
+								"toggle-delete",
+								"654df558f474781590e42604"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Assignments",
+			"item": [
+				{
+					"name": "Get All Assignments",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:8000/api/assignment/getall",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"assignment",
+								"getall"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get One Assignment",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:8000/api/assignment/654f58390f24e7b4d4b65bc6",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"assignment",
+								"654f58390f24e7b4d4b65bc6"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add Assignment To a Chapter",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"Programming Quiz\",\r\n    \"questions\": [\r\n        {\r\n        \"text\": \"What is the output of 2 + 2 in JavaScript?\",\r\n        \"options\": [\"3\", \"4\", \"22\"],\r\n        \"correctOptionIndex\": 1\r\n        },\r\n        {\r\n        \"text\": \"What is a function in programming?\",\r\n        \"options\": [\"A keyword\", \"A reusable block of code\", \"A variable type\"],\r\n        \"correctOptionIndex\": 1\r\n        },\r\n        {\r\n        \"text\": \"Which programming language is known for its simplicity and readability?\",\r\n        \"options\": [\"Python\", \"C++\", \"Java\"],\r\n        \"correctOptionIndex\": 0\r\n        }\r\n    ],\r\n    \"createdBy\": \"654b4b508e7d24bdf4dc1ebe\",\r\n    \"chapterId\": \"653a960932053353763732af\"\r\n    // \"course\": \"course_id_3\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/assignment/add-to-chapter",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"assignment",
+								"add-to-chapter"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add Assignment To a Sub Chapter",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"History Assignment\",\r\n    \"description\": \"Write an essay on a historical event\",\r\n    \"dueDate\": \"2023-11-15T18:00:00Z\",\r\n    \"maxPoints\": 60,\r\n    \"createdBy\": \"654b4b508e7d24bdf4dc1ebe\",\r\n    \"chapterId\": \"653a960932053353763732af\",\r\n    \"subChapterId\": \"653d3c3b7543d6263bf8ac2c\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/assignment/add-to-sub-chapter",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"assignment",
+								"add-to-sub-chapter"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update One Assignment",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    // \"title\": \"Chapter 2 updated\",\r\n    \"title\": \"Computer Science Assignment\",\r\n    \"description\": \"Implement a sorting algorithm\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/assignment/update/654f58390f24e7b4d4b65bc6",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"assignment",
+								"update",
+								"654f58390f24e7b4d4b65bc6"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Toggle Delete on One Assignment",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:8000/api/quiz/toggle-delete/654df558f474781590e42604",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"quiz",
+								"toggle-delete",
+								"654df558f474781590e42604"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Users",
+			"item": [
+				{
+					"name": "Get All Users",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:8000/api/auth/all-users",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"auth",
+								"all-users"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Learners",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:8000/api/auth/all-learners",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"auth",
+								"all-learners"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Instructors",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:8000/api/auth/all-Instructors",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"auth",
+								"all-Instructors"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get One User",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "127.0.0.1:8000/api/auth/detail/654ba91bbc77511a6cbc2e76",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"auth",
+								"detail",
+								"654ba91bbc77511a6cbc2e76"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "SignUp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"arafat@gmail.com\",\r\n    \"password\": \"Pass@1234\",\r\n    \"passwordConfirm\": \"Pass@1234\",\r\n    \"role\": \"user\",\r\n    \"name\": \"arafat\",\r\n    \"phone\": \"01999999999\",\r\n    \"gender\": \"male\",\r\n    \"address\": {\r\n            // \"house\": \"green tower\",\r\n            // \"road\": \"111/1 north baridhara\",\r\n            // \"area\": \"baridhara\",\r\n            \"city\": \"dhaka\",\r\n            \"country\": \"bangladesh\"\r\n        }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/auth/sign-up",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"auth",
+								"sign-up"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "SignUp Learner",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"arafatlearner@gmail.com\",\r\n    \"password\": \"Pass@1234\",\r\n    \"passwordConfirm\": \"Pass@1234\",\r\n    \"role\": \"learner\",\r\n    \"name\": \"arafat\",\r\n    \"phone\": \"01999999999\",\r\n    \"gender\": \"male\",\r\n    \"address\": {\r\n            // \"house\": \"green tower\",\r\n            // \"road\": \"111/1 north baridhara\",\r\n            // \"area\": \"baridhara\",\r\n            \"city\": \"dhaka\",\r\n            \"country\": \"bangladesh\"\r\n        }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/auth/sign-up/learner",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"auth",
+								"sign-up",
+								"learner"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "SignUp Instructor",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"arafat@gmail.com\",\r\n    \"password\": \"Pass@1234\",\r\n    \"passwordConfirm\": \"Pass@1234\",\r\n    \"role\": \"instructor\",\r\n    \"name\": \"arafat\",\r\n    \"phone\": \"01999999999\",\r\n    \"gender\": \"male\",\r\n    \"address\": {\r\n            // \"house\": \"green tower\",\r\n            // \"road\": \"111/1 north baridhara\",\r\n            // \"area\": \"baridhara\",\r\n            \"city\": \"dhaka\",\r\n            \"country\": \"bangladesh\"\r\n        }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/auth/sign-up/instructor",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"auth",
+								"sign-up",
+								"instructor"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "SignUp Admin",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"jonadmin@gmail.com\",\r\n    \"password\": \"Pass@1234\",\r\n    \"passwordConfirm\": \"Pass@1234\",\r\n    \"role\": \"admin\",\r\n    \"name\": \"jon\",\r\n    \"phone\": \"01999999999\",\r\n    \"gender\": \"male\",\r\n    \"address\": {\r\n            // \"house\": \"green tower\",\r\n            // \"road\": \"111/1 north baridhara\",\r\n            // \"area\": \"baridhara\",\r\n            \"city\": \"dhaka\",\r\n            \"country\": \"bangladesh\"\r\n        }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/auth/sign-up/admin",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"auth",
+								"sign-up",
+								"admin"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "LogIn",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"abir@gmail.com\",\r\n    \"password\": \"Pass@1234\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/auth/login",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "LogIn as Learner",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"arafatlearner@gmail.com\",\r\n    \"password\": \"Pass@1234\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/auth/login/learner",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"auth",
+								"login",
+								"learner"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "LogIn as Instructor",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"arafatinstructor@gmail.com\",\r\n    \"password\": \"Pass@1234\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/auth/login/instructor",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"auth",
+								"login",
+								"instructor"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "LogIn as Admin",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"jonadmin@gmail.com\",\r\n    \"password\": \"Pass@1234\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/auth/login/admin",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"auth",
+								"login",
+								"admin"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Refresh Token",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2NTQyNTY0MjNiMDkwMmEwODM1Y2Q5MWMiLCJlbWFpbCI6ImFiaXJAZ21haWwuY29tIiwidXNlciI6eyJfaWQiOiI2NTQyNTY0MjNiMDkwMmEwODM1Y2Q5MWEiLCJuYW1lIjoiYWJpciIsInBob25lIjoiMDE5OTk5OTk5OTkifSwiaWF0IjoxNjk4ODU2MTM2LCJleHAiOjE2OTg4NTc5MzZ9.MoA0ZP9M6UGbN6vhwWJBzkfMRQ8GKWsmYr6Sa6qmXIQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"refreshToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2NTQyNTY0MjNiMDkwMmEwODM1Y2Q5MWMiLCJlbWFpbCI6ImFiaXJAZ21haWwuY29tIiwidXNlciI6eyJfaWQiOiI2NTQyNTY0MjNiMDkwMmEwODM1Y2Q5MWEiLCJuYW1lIjoiYWJpciIsInBob25lIjoiMDE5OTk5OTk5OTkifSwiaWF0IjoxNjk4ODU2MTM2LCJleHAiOjE2OTk0NjA5MzZ9.uuaYkO5xRh4Fkwf2dTobtaVrsDtW473Z9mq2cCNDWAQ\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "127.0.0.1:8000/api/auth/whoami",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"api",
+								"auth",
+								"whoami"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

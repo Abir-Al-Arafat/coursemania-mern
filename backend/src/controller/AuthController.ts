@@ -2,7 +2,7 @@ import { NextFunction, Request, Response } from "express";
 import mongoose from "mongoose";
 import { validationResult, ValidationError } from "express-validator";
 import HTTP_STATUS from "../constants/statusCodes.ts";
-import bcrypt from "bcrypt";
+import bcrypt from "bcryptjs";
 import AuthModel from "../model/AuthModel.ts";
 import UserModel from "../model/UserModel.ts";
 import LearnerModel from "../model/LearnerModel.ts";
@@ -276,7 +276,7 @@ class AuthController {
                 return sendResponse(res, HTTP_STATUS.CONFLICT, "Email is already registered");
             }
 
-            const hashedPassword = await bcrypt.hash(password, 10).then((hash) => {
+            const hashedPassword = await bcrypt.hash(password, 10).then((hash: string) => {
                 return hash;
             });
             const user = await UserModel.create({
@@ -341,7 +341,7 @@ class AuthController {
                 return sendResponse(res, HTTP_STATUS.CONFLICT, "Email is already registered");
             }
 
-            const hashedPassword = await bcrypt.hash(password, 10).then((hash) => {
+            const hashedPassword = await bcrypt.hash(password, 10).then((hash: string) => {
                 return hash;
             });
 
@@ -419,7 +419,7 @@ class AuthController {
                 return sendResponse(res, HTTP_STATUS.CONFLICT, "Email is already registered");
             }
 
-            const hashedPassword = await bcrypt.hash(password, 10).then((hash) => {
+            const hashedPassword = await bcrypt.hash(password, 10).then((hash: string) => {
                 return hash;
             });
 
@@ -490,7 +490,7 @@ class AuthController {
                 return sendResponse(res, HTTP_STATUS.CONFLICT, "Email is already registered");
             }
 
-            const hashedPassword = await bcrypt.hash(password, 10).then((hash) => {
+            const hashedPassword = await bcrypt.hash(password, 10).then((hash: string) => {
                 return hash;
             });
             const user = await UserModel.create({
@@ -574,7 +574,6 @@ class AuthController {
 
             const refreshTokenValid = jsonwebtoken.verify(refreshToken, process.env.SECRET_KEY);
             if (refreshTokenValid) {
-                const authResponse: IAuthResponse = auth.toJSON();
                 const jwtPayload = {
                     _id: auth._id,
                     email: auth.email,
@@ -585,7 +584,10 @@ class AuthController {
                     expiresIn: process.env.JWT_EXPIRE,
                 });
 
-                authResponse.token = jwt;
+                const authResponse: IAuthResponse = {
+                    ...auth.toJSON(),
+                    token: jwt,
+                };
                 return sendResponse(res, HTTP_STATUS.OK, "Successfully refreshed token", authResponse);
             }
         } catch (error) {

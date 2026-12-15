@@ -48,3 +48,23 @@ export interface IQuiz {
     courses: Types.ObjectId[];
     isDeleted: boolean;
 }
+
+export interface ISubmission {
+    quiz: Types.ObjectId;
+    learner: Types.ObjectId;
+    answers: {
+        question: Types.ObjectId;
+        answer: number | null;
+        correct: boolean;
+    }[];
+    total: number;
+    completed: boolean;
+}
+
+export interface IProgress {
+    [key: string]: any;
+}
+
+export interface ITag {
+    name: string;
+}

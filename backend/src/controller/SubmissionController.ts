@@ -24,7 +24,11 @@ class Submission {
 
             const submission = await SubmissionModel.create({
                 quiz: quizId,
-                answers: quiz.questions,
+                answers: quiz.questions.map((q: any) => ({
+                    question: q._id,
+                    answer: null,
+                    correct: false,
+                })),
                 learner: req.body.userId,
             });
             console.log(submission);
@@ -121,11 +125,11 @@ class Submission {
                 return sendResponse(res, HTTP_STATUS.NOT_FOUND, "Could not find submission");
             }
 
-            if (submission.answers.filter((element) => element.answer === null).length !== 0) {
+            if (submission.answers.filter((element: { answer: number | null }) => element.answer === null).length !== 0) {
                 return sendResponse(res, HTTP_STATUS.NOT_FOUND, "Quiz is not completed");
             }
 
-            const total = submission.answers.reduce((accumulator, element) => {
+            const total = submission.answers.reduce((accumulator: number, element: { correct: boolean }) => {
                 return accumulator + (element.correct ? 1 : 0);
             }, 0);
 

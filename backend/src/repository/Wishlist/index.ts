@@ -9,7 +9,7 @@ class WishlistRepository {
     const wishlist = await WishlistModel.find({})
       .populate("learner")
       .populate("courses.course");
-    const wishlistCount = await WishlistModel.find({}).count();
+    const wishlistCount = await WishlistModel.countDocuments();
     return { wishlist, wishlistCount };
   }
 

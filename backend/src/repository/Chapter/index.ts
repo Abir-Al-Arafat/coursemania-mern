@@ -6,7 +6,7 @@ import CourseRepository from "../Course/index.ts";
 class ChapterRepository {
   async getAll() {
     const chapters = await ChapterModel.find({}).populate("course");
-    const chaptersCount = await ChapterModel.find({}).count();
+    const chaptersCount = await ChapterModel.countDocuments();
     return { chapters, chaptersCount };
   }
 

@@ -9,19 +9,19 @@ import InstructorModel from "../../model/InstructorModel.ts";
 class AuthRepository {
     async getAllUsers() {
         const users = await AuthModel.find({}).populate("learner").populate("instructor").populate("admin");
-        const userCount = await AuthModel.find({}).count();
+        const userCount = await AuthModel.countDocuments();
         return { users, userCount };
     }
 
     async getAllLearners() {
         const learners = await LearnerModel.find({});
-        const learnersCount = await LearnerModel.find({}).count();
+        const learnersCount = await LearnerModel.countDocuments();
         return { learners, learnersCount };
     }
 
     async getAllInstructors() {
         const instructors = await InstructorModel.find({});
-        const instructorsCount = await InstructorModel.find({}).count();
+        const instructorsCount = await InstructorModel.countDocuments();
         return { instructors, instructorsCount };
     }
 

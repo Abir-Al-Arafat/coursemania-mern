@@ -7,7 +7,7 @@ import ChapterRepository from "../Chapter/index.ts";
 class QuizRepository {
     async getAll() {
         const quizzes = await QuizModel.find({}).populate("chapters").populate("createdBy").populate("courses");
-        const quizCount = await QuizModel.find({}).count();
+        const quizCount = await QuizModel.countDocuments();
         return { quizzes, quizCount };
     }
 

@@ -7,7 +7,7 @@ class CourseRepository {
             .skip((page - 1) * limit)
             .limit(limit)
             .populate("chapters");
-        const courseCount = await CourseModel.find({}).count();
+        const courseCount = await CourseModel.countDocuments();
         return { courses, courseCount };
     }
 

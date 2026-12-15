@@ -7,7 +7,7 @@ import ChapterRepository from "../Chapter/index.ts";
 class AssignmentRepository {
     async getAll() {
         const assignment = await AssignmentModel.find({}).populate("chapters").populate("createdBy");
-        const assignmentCount = await AssignmentModel.find({}).count();
+        const assignmentCount = await AssignmentModel.countDocuments();
         return { assignment, assignmentCount };
     }
 

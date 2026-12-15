@@ -220,7 +220,7 @@ class Course {
             }
 
             if (updatedCourseData.chapters) {
-                const chaptersCount = await ChapterModel.find({ _id: updatedCourseData.chapters }).count();
+                const chaptersCount = await ChapterModel.countDocuments({ _id: updatedCourseData.chapters });
                 if (chaptersCount !== updatedCourseData.chapters.length) {
                     return sendResponse(res, HTTP_STATUS.NOT_FOUND, "Chapter IDs provided were not valid");
                 }

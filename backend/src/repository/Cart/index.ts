@@ -9,7 +9,7 @@ class CartRepository {
     const carts = await CartModel.find({})
       .populate("learner")
       .populate("courses.course");
-    const cartsCount = await CartModel.find({}).count();
+    const cartsCount = await CartModel.countDocuments();
     return { carts, cartsCount };
   }
 

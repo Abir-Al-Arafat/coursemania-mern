@@ -10,7 +10,7 @@ class ReviewRepository {
     const reviews = await ReviewModel.find({})
       .populate("course")
       .populate("reviews.learner");
-    const reviewsCount = await ReviewModel.find({}).count();
+    const reviewsCount = await ReviewModel.countDocuments();
     return { reviews, reviewsCount };
   }
 
